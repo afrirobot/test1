@@ -1,7 +1,7 @@
 {
   "name": "afrirobot-react",
   "engines": {
-    "node": ">=18.x"
+    "node": "24.x"
   },
   "version": "1.0.0",
   "description": "Afrirobot React Application",
